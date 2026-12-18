@@ -44,7 +44,7 @@ function startDuel() {
   state.phase = "battle";
   pushLog(state, "The duel begins. Your turn.");
   beginTurn(state, state.player);
-  ui.hint = "Click a card to play it. Creatures attack from next turn.";
+  ui.hint = "Click a card to play it. Creatures attack from next turn. Space ends your turn.";
   sfx.turn();
   draw();
 }
